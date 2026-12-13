@@ -138,8 +138,8 @@ If you use these data or this code, please cite the manuscript and this
 repository:
 
 ```bibtex
-@misc{chen2026conjunction,
-  author       = {Chen, Hongzi and Wu, Yujun},
+@misc{fei2026conjunction,
+  author       = {Fei, Dingzhou and Chen, Hongzi and Chen, Xiang and Ma, Guanhui and Wu, Yujun and Liang, Xianhua},
   title        = {Data and analysis code for: The conjunction fallacy: relevance or informativity?},
   year         = {2026},
   publisher    = {GitHub},
@@ -154,4 +154,6 @@ repository:
 
 ## Contact
 
-Hongzi Chen — <2825998496@qq.com>
+Maintained by Hongzi Chen — <2825998496@qq.com>. Correspondence about the paper:
+Xianhua Liang, School of Philosophy and Social Development, South China Normal
+University.
