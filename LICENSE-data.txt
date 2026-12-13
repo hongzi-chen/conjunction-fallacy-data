@@ -19,8 +19,9 @@ measures that legally restrict others from doing anything the license permits.
 Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Suggested attribution:
-  Chen, Hongzi and Wu, Yujun (2026). Data and analysis code for: The
-  conjunction fallacy: relevance or informativity?
+  Fei, Dingzhou, Chen, Hongzi, Chen, Xiang, Ma, Guanhui, Wu, Yujun and
+  Liang, Xianhua (2026). Data and analysis code for: The conjunction fallacy:
+  relevance or informativity?
   https://github.com/hongzi-chen/conjunction-fallacy-data (CC BY 4.0)
 
 The R code in code/ is licensed separately under the MIT License; see LICENSE.
