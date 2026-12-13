@@ -2,15 +2,27 @@ cff-version: 1.2.0
 message: "If you use these data or code, please cite this repository."
 title: "Data and analysis code for: The conjunction fallacy: relevance or informativity?"
 version: 1.1.0
-date-released: 2026-12-12
+date-released: 2026-12-14
 license: CC-BY-4.0
-# TODO: confirm author order, given names and affiliations before release.
 authors:
+  - family-names: Fei
+    given-names: Dingzhou
+    affiliation: Wuhan University, School of Philosophy
   - family-names: Chen
     given-names: Hongzi
-    email: 2825998496@qq.com
+    affiliation: South China Normal University, School of Philosophy and Social Development
+  - family-names: Chen
+    given-names: Xiang
+    affiliation: South China Normal University, School of Philosophy and Social Development
+  - family-names: Ma
+    given-names: Guanhui
+    affiliation: South China Normal University, School of Philosophy and Social Development
   - family-names: Wu
     given-names: Yujun
+    affiliation: South China Normal University, School of Philosophy and Social Development
+  - family-names: Liang
+    given-names: Xianhua
+    affiliation: South China Normal University, School of Philosophy and Social Development
 repository-code: "https://github.com/hongzi-chen/conjunction-fallacy-data"
 keywords:
   - conjunction fallacy
@@ -19,7 +31,7 @@ keywords:
   - mathematical informativity
   - cultural priming
 abstract: >-
-  De-identified raw data and R analysis code for five experiments on the
+  Anonymised raw data and R analysis code for five experiments on the
   conjunction fallacy. The five studies dissociate conversational relevance
   from informativity, show that cultural priming independently promotes the
   fallacy, and test whether explicit probabilistic information (mathematical
