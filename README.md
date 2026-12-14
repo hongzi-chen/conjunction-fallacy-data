@@ -1,5 +1,7 @@
 # Data and analysis code for *The conjunction fallacy: relevance or informativity?*
 
+[(https://doi.org/10.5281/zenodo.25177454)]
+
 Raw data, experimental materials and analysis code for the five experiments in
 the manuscript *The conjunction fallacy: relevance or informativity?*
 
@@ -148,9 +150,11 @@ repository:
 }
 ```
 
-<!-- When the Zenodo DOI exists, uncomment:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+The archived version of record is Zenodo record
+[10.5281/zenodo.25177454](https://doi.org/10.5281/zenodo.25177454)
+(Version 1.0, 2026-12-14). The concept DOI
+[10.5281/zenodo.25177453](https://doi.org/10.5281/zenodo.25177453) always
+resolves to the latest version.
 
 ## Contact
 
