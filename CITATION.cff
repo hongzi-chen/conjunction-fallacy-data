@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these data or code, please cite this repository."
 title: "Data and analysis code for: The conjunction fallacy: relevance or informativity?"
-version: 1.1.0
-date-released: 2026-12-14
+type: dataset
+version: 1.1.1
+date-released: 2026-12-13
 license: CC-BY-4.0
 authors:
   - family-names: Fei
@@ -30,7 +31,7 @@ identifiers:
     description: Concept DOI (always resolves to the latest archived version)
   - type: doi
     value: 10.5281/zenodo.25177454
-    description: Version DOI for Version 1.0 (2026-12-14)
+    description: Version DOI for version 1.1.1 (2026-12-13)
 keywords:
   - conjunction fallacy
   - conversational relevance
@@ -42,4 +43,6 @@ abstract: >-
   conjunction fallacy. The five studies dissociate conversational relevance
   from informativity, show that cultural priming independently promotes the
   fallacy, and test whether explicit probabilistic information (mathematical
-  informativity) suppresses it.
+  informativity) suppresses it. The R analysis code is released under the
+  MIT licence; the data and experimental materials are released under
+  CC BY 4.0.
