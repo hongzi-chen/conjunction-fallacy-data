@@ -1,6 +1,6 @@
 # Data and analysis code for *The conjunction fallacy: relevance or informativity?*
 
-[(https://doi.org/10.5281/zenodo.25177454)]
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25177454.svg)](https://doi.org/10.5281/zenodo.25177454)
 
 Raw data, experimental materials and analysis code for the five experiments in
 the manuscript *The conjunction fallacy: relevance or informativity?*
