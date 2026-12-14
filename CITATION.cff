@@ -24,6 +24,13 @@ authors:
     given-names: Xianhua
     affiliation: South China Normal University, School of Philosophy and Social Development
 repository-code: "https://github.com/hongzi-chen/conjunction-fallacy-data"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25177453
+    description: Concept DOI (always resolves to the latest archived version)
+  - type: doi
+    value: 10.5281/zenodo.25177454
+    description: Version DOI for Version 1.0 (2026-12-14)
 keywords:
   - conjunction fallacy
   - conversational relevance
