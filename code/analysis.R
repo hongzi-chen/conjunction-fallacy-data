@@ -75,7 +75,7 @@ read_experiment <- function(id) {
 }
 
 clean_experiment <- function(d) {
-  keep <- complete.cases(d[c("Group", "Questionnaire number", "Age", "Major")])
+  keep <- !is.na(d[["Questionnaire number"]])
   if (!setequal(unique(d$Group), unique(d$Group[keep]))) stop("Empty group after exclusions")
   d[keep, ] %>% dplyr::select(-starts_with("..."))
 }
