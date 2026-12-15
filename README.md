@@ -1,6 +1,6 @@
 # Data and analysis code for *The conjunction fallacy: relevance or informativity?*
 
-[](https://doi.org/10.5281/zenodo.25177453)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25244440.svg)](https://doi.org/10.5281/zenodo.25244440)
 
 Raw data, experimental materials and analysis code for the five experiments in
 the manuscript *The conjunction fallacy: relevance or informativity?*
@@ -155,6 +155,7 @@ repository:
   year         = {2026},
   publisher    = {GitHub},
   howpublished = {\url{https://github.com/hongzi-chen/conjunction-fallacy-data}},
+  doi          = {10.5281/zenodo.25244440},
   note         = {Version 1.1.2}
 }
 ```
@@ -162,9 +163,8 @@ repository:
 The concept DOI [10.5281/zenodo.25177453](https://doi.org/10.5281/zenodo.25177453)
 always resolves to the latest archived version. Version 1.1.1 (2026-12-13) is
 archived at [10.5281/zenodo.25177454](https://doi.org/10.5281/zenodo.25177454).
-Version 1.1.2 will be archived as a new Zenodo version, and its version DOI
-will be added here once it is available.
-
+Version 1.1.2 (2026-12-15) is archived at
+[10.5281/zenodo.25244440](https://doi.org/10.5281/zenodo.25244440).
 ## Contact
 
 Maintained by Hongzi Chen — <2825998496@qq.com>. Correspondence about the paper:
