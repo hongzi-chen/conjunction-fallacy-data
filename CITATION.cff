@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these data or code, please cite this repository."
 title: "Data and analysis code for: The conjunction fallacy: relevance or informativity?"
 type: dataset
-version: 1.1.1
-date-released: 2026-12-13
+version: 1.1.2
+date-released: 2026-12-15
 license: CC-BY-4.0
 authors:
   - family-names: Fei
@@ -29,9 +29,6 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25177453
     description: Concept DOI (always resolves to the latest archived version)
-  - type: doi
-    value: 10.5281/zenodo.25177454
-    description: Version DOI for version 1.1.1 (2026-12-13)
 keywords:
   - conjunction fallacy
   - conversational relevance
