@@ -1,6 +1,6 @@
 # Data and analysis code for *The conjunction fallacy: relevance or informativity?*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25177454.svg)](https://doi.org/10.5281/zenodo.25177454)
+[](https://doi.org/10.5281/zenodo.25177454)
 
 Raw data, experimental materials and analysis code for the five experiments in
 the manuscript *The conjunction fallacy: relevance or informativity?*
@@ -27,19 +27,18 @@ manuscript.
 
 | File | Experiment | Design | Raw rows | Analysed *N* |
 | --- | --- | --- | --- | --- |
-| `Ex1.csv` | 1   | 3 × 2 cultural prime × conversational relevance | 191 | 190 |
+| `Ex1.csv` | 1   | 3 × 2 cultural prime × conversational relevance | 191 | 191 |
 | `Ex2.csv` | 2   | 2 × 2 context × question space | 121 | 121 |
-| `Ex3.csv` | 3   | mathematical informativity: low / medium / high | 96  | 92  |
+| `Ex3.csv` | 3   | mathematical informativity: low / medium / high | 96  | 96  |
 | `Ex4.csv` | 4   | dice paradigm, clear vs unclear probability space | 65  | 65  |
 | `Ex5.csv` | 5   | 2 × 2 mathematical informativity × representativeness | 117 | 117 |
 
-Two notes on the sample sizes. In Experiment 3, four rows have a missing age or
-major; the 92 participants reported in the manuscript are those with complete
-demographic information (33/32/27). In Experiment 1, one participant left the
-major blank; the screening rule in `code/analysis.R` drops that row, so the
-analysis runs on 190 rather than 191. The `Sample_flow` sheet of each workbook
-gives the exact count per group, and `docs/data_dictionary.md` explains how to
-recover the 191-participant version.
+All rows with a non-missing `Questionnaire number` are analysed; a missing age or
+major does not exclude a participant. In Experiment 1 this includes one `g5`
+participant with a blank major (age 17), and in Experiment 3 it includes four
+`g3` participants with missing age and/or major, so the analysed samples are 191
+and 96 respectively. `Age` and `Major` enter no model. The `Sample_flow` sheet of
+each workbook gives the raw, missing and included counts per group.
 
 The CSVs are UTF-8, one row per participant, empty cells for missing responses.
 All collected rows are present: the exclusions are applied by the script, not
